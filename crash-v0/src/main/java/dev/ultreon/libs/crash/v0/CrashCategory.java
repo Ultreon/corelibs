@@ -48,7 +48,7 @@ public class CrashCategory {
         StringBuilder sb = new StringBuilder();
         sb.append(this.details).append(": \r\n");
 
-        if (this.entries.size() > 0) {
+        if (!this.entries.isEmpty()) {
             ArrayList<AbstractMap.SimpleEntry<String, String>> simpleEntries = new ArrayList<>(this.entries);
             for (int i = 0; i < simpleEntries.size() - 1; i++) {
                 AbstractMap.SimpleEntry<String, String> entry = simpleEntries.get(i);

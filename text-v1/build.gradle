@@ -1,0 +1,8 @@
+version rootProject.version
+
+dependencies {
+    implementation "com.google.code.gson:gson:$gson_version"
+
+    implementation project(":commons-v0")
+    implementation project(":translations-v1")
+}

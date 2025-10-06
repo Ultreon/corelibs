@@ -2,6 +2,7 @@ package dev.ultreon.libs.text.v0;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Range;
+import dev.ultreon.libs.commons.v0.Color;
 
 import java.awt.*;
 import java.awt.font.TextAttribute;
@@ -14,7 +15,7 @@ import static java.text.AttributedCharacterIterator.Attribute;
 public abstract class MutableText extends TextObject {
     final List<TextObject> extras = new ArrayList<>();
     private final Map<Attribute, Object> attrs = new HashMap<>();
-    private Color color;
+    private dev.ultreon.libs.commons.v0.Color color;
 
     @Override
     public AttributedString getAttrString() {
